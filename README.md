@@ -43,6 +43,7 @@ to fix it before dinner.
 | **[unity-app](https://github.com/codemastervy/unity-app)** | Unity — free mental health & wellbeing app for NZ teens (work in progress, proprietary). Live demo on GitHub Pages. |
 | **[tv-home](https://github.com/codemastervy/tv-home)** | See the repo for details. |
 | **[arc-volume](https://github.com/codemastervy/arc-volume)** | See the repo for details. |
+| **[aquabots-rov-hull](https://github.com/codemastervy/aquabots-rov-hull)** | Aqua Bots v14: streamlined, self-righting 3D-printed ROV hull for 4 bilge-pump thrusters. Print files for Bambu H2S (PLA/PETG), SolidCraft + build123d models, 6-DOF sim and FEA. |
 | **student-wellbeing-app** | Award-winning app for NZ students dealing with mental health difficulties, built with Rotorua Lakes Council through App LaunchPad (repo coming soon) |
 
 ### Toolbox
