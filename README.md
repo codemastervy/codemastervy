@@ -45,6 +45,7 @@ to fix it before dinner.
 | **[arc-volume](https://github.com/codemastervy/arc-volume)** | See the repo for details. |
 | **[aquabots-rov-hull](https://github.com/codemastervy/aquabots-rov-hull)** | Aqua Bots v14: streamlined, self-righting 3D-printed ROV hull for 4 bilge-pump thrusters. Print files for Bambu H2S (PLA/PETG), SolidCraft + build123d models, 6-DOF sim and FEA. |
 | **[jellyfin-custom-tv](https://github.com/codemastervy/jellyfin-custom-tv)** | Bhullar TV: unofficial customised Jellyfin Android TV client + companion server plugin (GPL-2.0). Not affiliated with the Jellyfin project. |
+| **[jellyfin-direct-live](https://github.com/codemastervy/jellyfin-direct-live)** | Unofficial Jellyfin 12.4 plugin: faster Live TV starts by direct-playing the channel's own stream, with automatic fallback |
 | **student-wellbeing-app** | Award-winning app for NZ students dealing with mental health difficulties, built with Rotorua Lakes Council through App LaunchPad (repo coming soon) |
 
 ### Toolbox
