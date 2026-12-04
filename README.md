@@ -46,6 +46,16 @@ to fix it before dinner.
 | **[aquabots-rov-hull](https://github.com/codemastervy/aquabots-rov-hull)** | Aqua Bots v14: streamlined, self-righting 3D-printed ROV hull for 4 bilge-pump thrusters. Print files for Bambu H2S (PLA/PETG), SolidCraft + build123d models, 6-DOF sim and FEA. |
 | **[jellyfin-custom-tv](https://github.com/codemastervy/jellyfin-custom-tv)** | Bhullar TV: unofficial customised Jellyfin Android TV client + companion server plugin (GPL-2.0). Not affiliated with the Jellyfin project. |
 | **[jellyfin-direct-live](https://github.com/codemastervy/jellyfin-direct-live)** | Unofficial Jellyfin 12.4 plugin: faster Live TV starts by direct-playing the channel's own stream, with automatic fallback |
+| **[chores](https://github.com/codemastervy/chores)** | Fair chore rota for a household or flat: chores rotate to whoever has done them least, with optional pocket money. Data stays on your device. |
+| **[focus](https://github.com/codemastervy/focus)** | Study planner that spreads sessions before each exam (weakest topics, nearest exams first) plus a focus timer. Data stays on your device. |
+| **[pack](https://github.com/codemastervy/pack)** | Packing lists that work themselves out from trip length, type and weather, and remember what you add. Data stays on your device. |
+| **[habits](https://github.com/codemastervy/habits)** | Habit tracker with flexible goals (certain days or N times a week), fair streaks and heatmaps. Data stays on your device. |
+| **[split](https://github.com/codemastervy/split)** | Share costs with flatmates or on a trip: split expenses, see balances, settle up in few payments. Data stays on your device. |
+| **[home-panel](https://github.com/codemastervy/home-panel)** | Fast, tidy Home Assistant dashboard for phones, tablets and the TV. Connects directly with a long-lived token. |
+| **[garage](https://github.com/codemastervy/garage)** | Car log for NZ: WOF, rego, service and RUC reminders, fuel economy and running costs. Data stays on your device. |
+| **[meals](https://github.com/codemastervy/meals)** | Weekly meal planner: recipes, a week of dinners, and a shopping list sorted by aisle. Data stays on your device. |
+| **[recall](https://github.com/codemastervy/recall)** | Flashcards with spaced repetition and practice tests, made from your notes. Data stays on your device. |
+| **[bills](https://github.com/codemastervy/bills)** | Track bills and subscriptions: due dates, totals, reminders, calendar export. Data stays on your device. |
 | **student-wellbeing-app** | Award-winning app for NZ students dealing with mental health difficulties, built with Rotorua Lakes Council through App LaunchPad (repo coming soon) |
 
 ### Toolbox
