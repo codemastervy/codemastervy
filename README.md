@@ -56,6 +56,7 @@ to fix it before dinner.
 | **[meals](https://github.com/codemastervy/meals)** | Weekly meal planner: recipes, a week of dinners, and a shopping list sorted by aisle. Data stays on your device. |
 | **[recall](https://github.com/codemastervy/recall)** | Flashcards with spaced repetition and practice tests, made from your notes. Data stays on your device. |
 | **[bills](https://github.com/codemastervy/bills)** | Track bills and subscriptions: due dates, totals, reminders, calendar export. Data stays on your device. |
+| **[nvr-view](https://github.com/codemastervy/nvr-view)** | Android TV live view for Reolink, Provision-ISR and ONVIF camera recorders |
 | **student-wellbeing-app** | Award-winning app for NZ students dealing with mental health difficulties, built with Rotorua Lakes Council through App LaunchPad (repo coming soon) |
 
 ### Toolbox
