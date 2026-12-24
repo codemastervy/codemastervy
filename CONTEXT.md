@@ -36,8 +36,11 @@ contains one small piece of automation that is not obvious from reading
 
 - The table sits inside a `<details>` block. Keep the blank line before it, or
   GitHub shows it as plain text.
-- The stats, streak and language images come from gitskins.com and all use
-  `theme=github-dark`. Change the theme in all three together.
+- The pictures in `assets/` are our own files, so nothing depends on an outside stats site. `hero.svg` and `tools.svg`
+  are animated with CSS inside the SVG, carry their own font (Bricolage Grotesque, SIL Open Font License) and stand
+  still for people who turn animations off.
+- Project cards are 640x420, shown two to a row at 49% width. A card's text is part of the picture, so keep its
+  `alt` text in step with it.
 - `python3 -m unittest discover tests` tests the script. CI runs it on every
   pull request.
 - Bio, toolbox, and other prose sections are never touched by the
