@@ -14,12 +14,12 @@ contains one small piece of automation that is not obvious from reading
   authenticating with the workflow's `GITHUB_TOKEN` to get a 5,000/hour
   rate limit instead of the 60/hour limit shared by unauthenticated
   callers on GitHub-hosted runner IPs.
-- It skips forks, the repos named `codemastervy` and
-  `codemastervy.github.io`, and any repo whose name already appears in
-  `README.md` as a `github.com/codemastervy/<name>)` link (found by regex,
-  anywhere in the file — not only inside the table).
+- It skips forks, archived repos, the repos named `codemastervy` and
+  `codemastervy.github.io`, and any repo that already has a row in the
+  repository table. A link elsewhere, such as in Featured projects, doesn't
+  count as a row.
 - For each remaining repo, it appends one row (`**[name](url)** | description
-  |`) to the "Repositories" table. New rows are inserted right after the
+  |`) to the table under "All my repositories". New rows are inserted right after the
   last existing row that is both a table row (starts with `| **[`) and
   links to `github.com/codemastervy/...`. This is deliberate: a row with no
   working link yet (e.g. a "repo coming soon" placeholder) stays below all
@@ -34,6 +34,12 @@ contains one small piece of automation that is not obvious from reading
 
 ## Implications for editing README.md
 
+- The table sits inside a `<details>` block. Keep the blank line before it, or
+  GitHub shows it as plain text.
+- The stats, streak and language images come from gitskins.com and all use
+  `theme=github-dark`. Change the theme in all three together.
+- `python3 -m unittest discover tests` tests the script. CI runs it on every
+  pull request.
 - Bio, toolbox, and other prose sections are never touched by the
   automation — edit them freely.
 - If you manually add or edit a repo row, keep the exact link format

@@ -16,7 +16,7 @@ SKIP_REPOS = {"codemastervy", "codemastervy.github.io"}
 README_FILE = Path(__file__).resolve().parent.parent / "README.md"
 
 
-def fetch_repos():
+def fetch_page(page):
     headers = {"Accept": "application/vnd.github+json", "User-Agent": USERNAME}
     # Authenticated requests get a 5,000/hour rate limit tied to this repo's
     # token instead of the 60/hour limit shared by every unauthenticated
@@ -25,20 +25,42 @@ def fetch_repos():
     if token:
         headers["Authorization"] = f"Bearer {token}"
     req = urllib.request.Request(
-        f"https://api.github.com/users/{USERNAME}/repos?per_page=100&sort=created",
+        f"https://api.github.com/users/{USERNAME}/repos?per_page=100&sort=created&page={page}",
         headers=headers,
     )
     with urllib.request.urlopen(req, timeout=30) as resp:
         return json.load(resp)
 
 
+def fetch_repos():
+    """Every public repo, 100 at a time."""
+    repos, page = [], 1
+    while True:
+        batch = fetch_page(page)
+        repos += batch
+        if len(batch) < 100:
+            return repos
+        page += 1
+
+
 def existing_repo_names(md):
-    return set(re.findall(rf'github\.com/{USERNAME}/([\w.-]+)\)', md))
+    """Repos that already have a row in the table.
+
+    Only rows count: a repo linked from the intro or the featured projects
+    still needs its own row. In a row the link text is the repo's exact name.
+    """
+    return set(re.findall(rf'^\| \*\*\[([\w.-]+)\]\(https://github\.com/{USERNAME}/\1\)', md, re.MULTILINE))
+
+
+def cell(text):
+    """Text that is safe inside a table cell: one line, no column breaks, no HTML."""
+    text = " ".join(text.split())
+    return text.replace("\\", "\\\\").replace("|", "\\|").replace("<", "&lt;")
 
 
 def build_row(repo):
     name = repo["name"]
-    desc = repo["description"] or "See the repo for details."
+    desc = cell(repo["description"] or "See the repo for details.")
     return f"| **[{name}](https://github.com/{USERNAME}/{name})** | {desc} |\n"
 
 
@@ -49,7 +71,7 @@ def main():
     repos = fetch_repos()
     new_repos = [
         r for r in repos
-        if not r["fork"] and r["name"] not in SKIP_REPOS and r["name"] not in known
+        if not r["fork"] and not r.get("archived") and r["name"] not in SKIP_REPOS and r["name"] not in known
     ]
 
     if not new_repos:
