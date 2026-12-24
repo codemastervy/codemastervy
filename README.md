@@ -1,7 +1,7 @@
 <img src="assets/hero.svg" width="100%" alt="Kia ora, I'm Isherveer. I build software for my TV, my watch, underwater robots and NZ teens. Computer Science, University of Waikato.">
 
 **I'm looking for an IT or software internship.** I'm a Computer Science student in Rotorua, New Zealand, and I learn by
-running things for real. My house's photo backups, DNS and home automation live on a small server I look after, and most of
+running things for real. My house's photo backups, DNS and home automation live on a small server I look after, and much of
 what's below started as something I needed at home.
 
 <a href="https://codemastervy.github.io"><img src="assets/btn-portfolio.webp" height="44" alt="See my portfolio"></a>
