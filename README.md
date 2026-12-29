@@ -71,6 +71,7 @@ studying for AWS Cloud Practitioner (CLF-C02), and I speak English and Punjabi.
 | **[bills](https://github.com/codemastervy/bills)** | Track bills and subscriptions: due dates, totals, reminders, calendar export. Data stays on your device. |
 | **[nvr-view](https://github.com/codemastervy/nvr-view)** | Android TV live view for Reolink, Provision-ISR and ONVIF camera recorders |
 | **[jellyfin-dvd-menus](https://github.com/codemastervy/jellyfin-dvd-menus)** | Original DVD disc menus for Jellyfin (web, mobile apps, TV app). Unofficial. |
+| **[goldair-gppf320-ha](https://github.com/codemastervy/goldair-gppf320-ha)** | Goldair GPPF320 Wi-Fi pedestal fan in Home Assistant — no-key keepalive to stop Wi-Fi drops, and a Mushroom/card-mod card with F1–F4 speed buttons and oscillate. Network-only, no flashing. |
 | **student-wellbeing-app** | Award-winning app for NZ students dealing with mental health difficulties, built with Rotorua Lakes Council through App LaunchPad (repo coming soon) |
 
 </details>
